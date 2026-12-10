@@ -13,3 +13,7 @@ Character count: **126**, excluding the trailing newline. Limit: **140 character
 ## Run
 
 `python3 main.py` writes `/output/entry.txt`.
+
+## Verification
+
+Ran `python3 main.py` locally: `/output/entry.txt` is 127 bytes — the 126-character line plus one trailing newline, inside the 140-character limit. Output is deterministic; no network, no randomness, stdlib only.
